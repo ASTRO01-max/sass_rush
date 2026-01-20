@@ -1,0 +1,30 @@
+.header {
+    background-color: #000000;
+}
+
+
+.header__wrapper {
+    display: flex;
+
+}
+
+
+.header__list {
+    display: flex;
+    // flex-wrap: wrap;
+    list-style: none;
+}
+
+
+.header__link {
+    color: #F8F7F7;
+    text-decoration: none;
+}
+
+.header__sign-in {
+    color: #F8F7F7;
+}
+
+.header__sign-up {
+    color: #F8F7F7;
+}
